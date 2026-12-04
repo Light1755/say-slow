@@ -27,6 +27,13 @@ flutter build web --release --base-href /say-slow/
 
 Local outputs `build/apk/app-release.apk`, `build/app/outputs/flutter-apk/app-release.apk`, `build/web`.
 
+## Published
+
+- GitHub: `https://github.com/Light1755/say-slow`
+- Web: `https://light1755.github.io/say-slow/`
+- Android APK: `https://github.com/Light1755/say-slow/releases/download/v1.0.0/app-release.apk`
+- Release: `https://github.com/Light1755/say-slow/releases/tag/v1.0.0`
+
 ## Scope
 
 Not AAC replacement, speech therapy, legal/medical advice, or guaranteed communication outcome. No speech output.
